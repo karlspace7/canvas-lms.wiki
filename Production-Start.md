@@ -136,7 +136,7 @@ $ sudo npm install -g npm@latest
 
 Most of Canvas' dependencies are Ruby Gems. Ruby Gems are a Ruby-specific package management system that operates orthogonally to operating-system package management systems.
 
-## Update Ruby Gem Sorce
+## Update Ruby Gem Source
 
 在执行 `bundle install` 之前，需要将代码库中所有引用 `https://rubygems.org/` 的地方修改成 `https://gems.ruby-china.com/` 
 
